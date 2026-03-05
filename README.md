@@ -38,7 +38,7 @@ Sara Acet
 
 ---
 
-## English
+
 
 This project analyzes relationships between **series genres** using **association rule mining** techniques and generates genre recommendations.
 
